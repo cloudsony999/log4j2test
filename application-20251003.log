@@ -1,0 +1,5 @@
+2025-10-03 15:49:47.555 [main] DEBUG Test.class - We've just greeted the user!
+2025-10-03 15:49:47.556 [main] INFO  Test.class - We've just greeted the user!
+2025-10-03 15:49:47.557 [main] WARN  Test.class - We've just greeted the user!
+2025-10-03 15:49:47.557 [main] ERROR Test.class - We've just greeted the user!
+2025-10-03 15:49:47.557 [main] FATAL Test.class - We've just greeted the user!
